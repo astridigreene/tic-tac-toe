@@ -930,3 +930,4 @@ screen.onkey(quit,"z")
 screen.onkey(playAgain,"0")
 
 screen.listen()
+turtle.done()
